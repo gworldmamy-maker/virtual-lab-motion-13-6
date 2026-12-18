@@ -1,0 +1,3 @@
+interface:
+  display_name: "LMS Virtual.Lab Motion 13.6"
+  short_description: "Motion 13.6 多体动力学建模指引、批量求解与结果检查"
